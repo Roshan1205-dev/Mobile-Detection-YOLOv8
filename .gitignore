@@ -1,0 +1,34 @@
+# Environments
+.env
+.env.*
+!.env.example
+venv/
+env/
+yoloenv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.bin
+*.dll
+
+# ML and Large Files
+*.pt
+!best.pt
+*.faiss
+*.fits
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
